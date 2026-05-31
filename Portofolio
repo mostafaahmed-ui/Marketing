@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mustafa Ahmed — Performance Marketing Portfolio</title>
+<meta name="description" content="Senior Performance Marketer helping e-commerce brands in GCC and North Africa scale with Google & Meta Ads. 1M+ SAR revenue, 28.64x ROAS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --syne: 'Syne', sans-serif;
+    --fig: 'Figtree', sans-serif;
+    --ink: #0d1117;
+    --ink2: #3a3f4a;
+    --ink3: #6b7280;
+    --surf: #ffffff;
+    --surf2: #f6f8fa;
+    --surf3: #eef1f5;
+    --accent: #1a56db;
+    --accent-light: #e8f0fe;
+    --accent-dim: #93b4f7;
+    --green: #0f7b55;
+    --green-light: #e6f7f1;
+    --amber: #b45309;
+    --amber-light: #fef3c7;
+    --border: #e2e6ed;
+    --border-strong: #c5cdd8;
+    --red: #c0392b;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--surf2);
+    color: var(--ink);
+    font-family: var(--fig);
+    font-size: 16px;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  /* ── LAYOUT ── */
+  .page-wrapper {
+    max-width: 860px;
+    margin: 0 auto;
+    background: var(--surf);
+    box-shadow: 0 0 0 1px var(--border), 0 4px 32px rgba(0,0,0,0.06);
+    min-height: 100vh;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--ink);
+    padding: 4rem 3rem 3rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(26,86,219,0.18) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: -60px;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, rgba(147,180,247,0.08) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .hero-inner { position: relative; z-index: 1; }
+
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-dim);
+    margin-bottom: 1.2rem;
+  }
+  .hero-eyebrow i { font-size: 13px; }
+
+  .hero h1 {
+    font-family: var(--syne);
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    font-weight: 800;
+    color: #fff;
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    margin-bottom: 0.4rem;
+  }
+  .hero h1 span { color: #93b4f7; }
+
+  .hero-role {
+    font-size: 13px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.45);
+    letter-spacing: 0.04em;
+    margin-bottom: 1rem;
+  }
+
+  .hero-desc {
+    font-size: 15px;
+    color: rgba(255,255,255,0.55);
+    font-weight: 300;
+    max-width: 540px;
+    line-height: 1.75;
+    margin-bottom: 2rem;
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 2.2rem;
+  }
+  .hstat { border-left: 2px solid rgba(147,180,247,0.35); padding-left: 14px; }
+  .hstat-val {
+    font-family: var(--syne);
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #fff;
+    line-height: 1;
+  }
+  .hstat-lbl {
+    font-size: 11px;
+    color: rgba(255,255,255,0.4);
+    margin-top: 4px;
+    letter-spacing: 0.03em;
+  }
+
+  .cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    background: var(--accent);
+    color: #fff;
+    font-family: var(--fig);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 13px 24px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.18s, transform 0.18s;
+  }
+  .cta-btn:hover { background: #1748c2; transform: translateY(-1px); }
+  .cta-btn i { font-size: 16px; }
+
+  /* ── NAV ── */
+  .nav {
+    background: var(--surf);
+    display: flex;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav::-webkit-scrollbar { display: none; }
+
+  .nav-tab {
+    font-family: var(--fig);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 15px 22px;
+    color: var(--ink3);
+    cursor: pointer;
+    white-space: nowrap;
+    border: none;
+    border-bottom: 2px solid transparent;
+    background: none;
+    transition: all 0.18s;
+  }
+  .nav-tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+  .nav-tab:hover:not(.active) { color: var(--ink2); background: var(--surf2); }
+
+  /* ── SECTIONS ── */
+  .section { display: none; padding: 2.5rem 3rem 3.5rem; }
+  .section.active { display: block; }
+
+  /* ── CASE STUDY HEADER ── */
+  .cs-top { margin-bottom: 2rem; }
+  .tag-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 1.2rem; }
+  .tag {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 4px 11px;
+    border-radius: 5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .t-blue { background: var(--accent-light); color: #1a3a8f; }
+  .t-green { background: var(--green-light); color: #0a5c3d; }
+  .t-amber { background: var(--amber-light); color: #92400e; }
+
+  .cs-top h2 {
+    font-family: var(--syne);
+    font-size: clamp(1.5rem, 3.5vw, 2.1rem);
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.6rem;
+  }
+  .cs-top h2 em { font-style: normal; color: var(--accent); }
+  .cs-sub { font-size: 14px; color: var(--ink3); line-height: 1.65; }
+
+  /* ── METRICS GRID ── */
+  .metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
+    margin-bottom: 1.8rem;
+  }
+  .mc {
+    background: var(--surf2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+  }
+  .mc.accent {
+    background: var(--accent-light);
+    border-color: #b3c9f5;
+  }
+  .mc-lbl {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink3);
+    margin-bottom: 6px;
+  }
+  .mc.accent .mc-lbl { color: #3b5ec6; }
+  .mc-val {
+    font-family: var(--syne);
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1;
+  }
+  .mc.accent .mc-val { color: var(--accent); }
+  .mc-sub { font-size: 11px; color: var(--ink3); margin-top: 4px; }
+
+  /* ── DIVIDER ── */
+  .divider { height: 1px; background: var(--border); margin: 2rem 0; }
+
+  /* ── CONTENT BLOCKS ── */
+  .block {
+    background: var(--surf);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.4rem 1.6rem;
+    margin-bottom: 1.2rem;
+  }
+  .block-hd {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+  .block-hd i { font-size: 16px; }
+  .block-hd.red { color: var(--red); }
+  .block-hd.blue { color: var(--accent); }
+  .block-hd.green { color: var(--green); }
+
+  .block-body {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--ink2);
+  }
+  .block-body b { font-weight: 600; color: var(--ink); }
+
+  .list {
+    list-style: none;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13.5px;
+    color: var(--ink2);
+    line-height: 1.6;
+  }
+  .list li i { font-size: 14px; margin-top: 3px; flex-shrink: 0; }
+  .list li i.red { color: var(--red); }
+  .list li i.green { color: var(--green); }
+
+  /* ── PROOF IMAGE ── */
+  .proof-wrap {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 1.2rem;
+    background: var(--surf3);
+  }
+  .proof-hd {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 16px;
+    border-bottom: 1px solid var(--border);
+    background: var(--surf);
+  }
+  .proof-hd i { font-size: 15px; color: var(--accent); }
+  .proof-hd span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--ink3);
+  }
+  .proof-hd .live-badge {
+    margin-left: auto;
+    background: var(--green-light);
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 20px;
+    border: 1px solid rgba(15,123,85,0.2);
+  }
+  .proof-wrap img {
+    width: 100%;
+    display: block;
+  }
+  .proof-cap {
+    padding: 9px 16px;
+    font-size: 12px;
+    color: var(--ink3);
+    background: var(--surf);
+    border-top: 1px solid var(--border);
+    line-height: 1.5;
+  }
+
+  /* ── QUOTE BAR ── */
+  .quote-bar {
+    background: var(--ink);
+    border-radius: 10px;
+    padding: 1.5rem 1.8rem;
+    margin-bottom: 1.2rem;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .quote-bar > i { font-size: 24px; color: rgba(255,255,255,0.25); flex-shrink: 0; margin-top: 2px; }
+  .quote-bar p { font-size: 14px; line-height: 1.8; color: rgba(255,255,255,0.8); font-style: italic; font-weight: 300; }
+  .quote-bar p b { font-weight: 600; color: #fff; font-style: normal; }
+
+  /* ── FOOTER CTA ── */
+  .footer-cta {
+    background: var(--accent-light);
+    border: 1px solid #b3c9f5;
+    border-radius: 12px;
+    padding: 2rem 2rem;
+    text-align: center;
+    margin-top: 1.8rem;
+  }
+  .footer-cta h3 {
+    font-family: var(--syne);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 0.5rem;
+  }
+  .footer-cta p { font-size: 14px; color: var(--ink3); margin-bottom: 1.4rem; line-height: 1.65; }
+
+  /* ── SERVICES ── */
+  .services-intro { margin-bottom: 2rem; }
+  .services-intro h2 {
+    font-family: var(--syne);
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    color: var(--ink);
+  }
+  .services-intro h2 em { font-style: normal; color: var(--accent); }
+  .services-intro p { font-size: 14px; color: var(--ink3); line-height: 1.7; }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px;
+    margin-bottom: 2rem;
+  }
+  .svc-card {
+    background: var(--surf);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.4rem 1.5rem;
+    transition: border-color 0.18s;
+  }
+  .svc-card:hover { border-color: var(--accent-dim); }
+  .svc-icon {
+    width: 42px; height: 42px;
+    border-radius: 10px;
+    background: var(--accent-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+  .svc-icon i { font-size: 20px; color: var(--accent); }
+  .svc-card h3 {
+    font-family: var(--syne);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 0.4rem;
+  }
+  .svc-card p { font-size: 13px; color: var(--ink3); line-height: 1.7; margin-bottom: 1rem; }
+  .svc-list { list-style: none; display: flex; flex-direction: column; gap: 5px; }
+  .svc-list li { font-size: 12.5px; color: var(--ink2); display: flex; align-items: center; gap: 7px; }
+  .svc-list li i { font-size: 13px; color: var(--green); flex-shrink: 0; }
+
+  /* ── WHO THIS IS FOR ── */
+  .who-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 10px;
+    margin: 1.5rem 0;
+  }
+  .who-card {
+    background: var(--surf2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .who-card i { font-size: 20px; color: var(--accent); flex-shrink: 0; }
+  .who-card span { font-size: 13px; font-weight: 500; color: var(--ink2); }
+
+  /* ── CONTACT ── */
+  .contact-hero {
+    background: var(--ink);
+    border-radius: 14px;
+    padding: 2.5rem 2.5rem;
+    margin-bottom: 1.8rem;
+    text-align: center;
+  }
+  .contact-hero h2 {
+    font-family: var(--syne);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 0.6rem;
+    line-height: 1.2;
+  }
+  .contact-hero h2 span { color: #93b4f7; }
+  .contact-hero p { font-size: 14px; color: rgba(255,255,255,0.55); line-height: 1.75; max-width: 480px; margin: 0 auto 1.8rem; }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin-bottom: 1.8rem;
+  }
+  .contact-card {
+    background: var(--surf);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.3rem 1.4rem;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .contact-card-icon {
+    width: 40px; height: 40px;
+    border-radius: 8px;
+    background: var(--accent-light);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .contact-card-icon i { font-size: 18px; color: var(--accent); }
+  .contact-card h4 { font-size: 13px; font-weight: 600; color: var(--ink); margin-bottom: 3px; }
+  .contact-card p { font-size: 12.5px; color: var(--ink3); line-height: 1.5; }
+  .pitch-block {
+    background: var(--surf2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.8rem 2rem;
+    margin-bottom: 1.5rem;
+  }
+  .pitch-block h3 {
+    font-family: var(--syne);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 1rem;
+  }
+  .pitch-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .pitch-step {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .step-num {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .step-body h4 { font-size: 13.5px; font-weight: 600; color: var(--ink); margin-bottom: 2px; }
+  .step-body p { font-size: 12.5px; color: var(--ink3); line-height: 1.55; }
+
+  /* ── FOOTER ── */
+  .site-footer {
+    background: var(--ink);
+    padding: 2rem 3rem;
+    text-align: center;
+  }
+  .site-footer p { font-size: 12px; color: rgba(255,255,255,0.3); }
+  .site-footer b { color: rgba(255,255,255,0.6); font-weight: 500; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    .hero { padding: 2.5rem 1.5rem 2rem; }
+    .hero-stats { gap: 1.2rem; }
+    .section { padding: 1.8rem 1.5rem 2.5rem; }
+    .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+    .services-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .site-footer { padding: 1.5rem; }
+    .quote-bar { flex-direction: column; gap: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page-wrapper">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <i class="ti ti-chart-bar"></i>
+        Performance Marketing Portfolio
+      </div>
+      <h1>Mustafa <span>Ahmed</span></h1>
+      <p class="hero-role">Senior Performance Marketer &nbsp;·&nbsp; E-Commerce Scaling Specialist</p>
+      <p class="hero-desc">Helping e-commerce brands in the GCC and North Africa scale predictably using data-driven Google &amp; Meta Ads architectures.</p>
+      <div class="hero-stats">
+        <div class="hstat">
+          <div class="hstat-val">1M+ SAR</div>
+          <div class="hstat-lbl">Revenue Generated</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-val">28.64x</div>
+          <div class="hstat-lbl">Peak ROAS</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-val">2,015+</div>
+          <div class="hstat-lbl">Purchases Built</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-val">10+ Yrs</div>
+          <div class="hstat-lbl">Experience</div>
+        </div>
+      </div>
+      <a href="#contact" class="cta-btn" onclick="showTab('contact', document.querySelector('.nav-tab:last-child')); return false;">
+        <i class="ti ti-phone"></i>
+        Book a 15-Min Growth Strategy Call
+      </a>
+    </div>
+  </header>
+
+  <!-- NAV -->
+  <nav class="nav" role="tablist" aria-label="Portfolio sections">
+    <button class="nav-tab active" onclick="showTab('cs1', this)" role="tab" aria-selected="true">Case Study #1</button>
+    <button class="nav-tab" onclick="showTab('cs2', this)" role="tab" aria-selected="false">Case Study #2</button>
+    <button class="nav-tab" onclick="showTab('services', this)" role="tab" aria-selected="false">Core Services</button>
+    <button class="nav-tab" onclick="showTab('contact', this)" role="tab" aria-selected="false">Let's Work Together</button>
+  </nav>
+
+  <!-- CASE STUDY 1 -->
+  <section id="cs1" class="section active" role="tabpanel">
+    <div class="cs-top">
+      <div class="tag-row">
+        <span class="tag t-blue"><i class="ti ti-map-pin"></i> KSA Market</span>
+        <span class="tag t-amber">Retail / E-Commerce</span>
+        <span class="tag t-green"><i class="ti ti-brand-google"></i> Google Ads</span>
+      </div>
+      <h2>Generating <em>1M+ SAR</em> in Sales Value<br>with a 28.64x ROAS</h2>
+      <p class="cs-sub">A precision search architecture that turned a disorganised account into a revenue machine — verified by real campaign data.</p>
+    </div>
+
+    <div class="metrics-grid">
+      <div class="mc accent">
+        <div class="mc-lbl">Total Revenue</div>
+        <div class="mc-val">1M+ SAR</div>
+        <div class="mc-sub">Verified sales value</div>
+      </div>
+      <div class="mc accent">
+        <div class="mc-lbl">ROAS</div>
+        <div class="mc-val">28.64x</div>
+        <div class="mc-sub">Return on ad spend</div>
+      </div>
+      <div class="mc">
+        <div class="mc-lbl">Total Spend</div>
+        <div class="mc-val">35K SAR</div>
+        <div class="mc-sub">Total invested</div>
+      </div>
+      <div class="mc">
+        <div class="mc-lbl">Conversions</div>
+        <div class="mc-val">894</div>
+        <div class="mc-sub">Purchases</div>
+      </div>
+      <div class="mc">
+        <div class="mc-lbl">Avg. CPA</div>
+        <div class="mc-val">39.1 SAR</div>
+        <div class="mc-sub">Per purchase</div>
+      </div>
+      <div class="mc">
+        <div class="mc-lbl">CTR</div>
+        <div class="mc-val">4.27%</div>
+        <div class="mc-sub">Click-through rate</div>
+      </div>
+      <div class="mc">
+        <div class="mc-lbl">Impressions</div>
+        <div class="mc-val">2.5M+</div>
+        <div class="mc-sub">Total reach</div>
+      </div>
+    </div>
+
+    <div class="proof-wrap">
+      <div class="proof-hd">
+        <i class="ti ti-shield-check"></i>
+        <span>Live campaign proof — KSA retail account</span>
+        <span class="live-badge">Verified</span>
+      </div>
+      <img src="assets/cs1-proof.png" alt="Google Ads dashboard showing 1M+ SAR revenue, 28.64x ROAS, 894 conversions on 35K SAR spend">
+      <div class="proof-cap">Google Ads campaign overview &nbsp;·&nbsp; Jun 2024 &nbsp;·&nbsp; KSA Retail Client &nbsp;·&nbsp; 1M SAR revenue / 28.64x ROAS verified</div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="block">
+      <div class="block-hd red"><i class="ti ti-alert-triangle"></i> The Challenge</div>
+      <p class="block-body">The client entered the <b>highly competitive KSA retail market</b> with limited local brand awareness and a structurally broken Google Ads account. Their problems were architectural, not budgetary.</p>
+      <ul class="list">
+        <li><i class="ti ti-x red"></i>No structured campaigns — budget bleeding into irrelevant queries</li>
+        <li><i class="ti ti-x red"></i>Broad intent segmentation — high-funnel and purchase-ready traffic treated identically</li>
+        <li><i class="ti ti-x red"></i>Unsustainable CPA — growing order volume meant growing losses per sale</li>
+        <li><i class="ti ti-x red"></i>No scalable architecture — zero path from ad spend to predictable revenue</li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <div class="block-hd blue"><i class="ti ti-settings-2"></i> The Approach</div>
+      <p class="block-body">Full account rebuild starting with <b>search intent segmentation</b> — isolating brand, competitor, generic, and product-specific campaigns into separate architectures. Tight negative keyword lists were implemented immediately to stop budget waste. High-intent campaigns were scaled aggressively while awareness-layer traffic was suppressed to protect CPA. Bid strategies remained manual until sufficient conversion data was established, then transitioned to Smart Bidding to compound performance.</p>
+      <ul class="list" style="margin-top: 1rem;">
+        <li><i class="ti ti-check green"></i>Comprehensive keyword research and intent-layer segmentation</li>
+        <li><i class="ti ti-check green"></i>High-converting ad copy aligned to each intent segment</li>
+        <li><i class="ti ti-check green"></i>Advanced audience targeting and remarketing layers</li>
+        <li><i class="ti ti-check green"></i>Conversion tracking as single source of truth from day one</li>
+        <li><i class="ti ti-check green"></i>Ongoing A/B testing and smart bidding optimisation</li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <div class="block-hd green"><i class="ti ti-trophy"></i> The Results</div>
+      <p class="block-body">The restructured account delivered <b>over 1,000,000 SAR in tracked revenue</b> on just 35,000 SAR in spend — a sustained 28.64x return. The 4.27% CTR confirmed keyword and copy alignment operating at top-tier quality. At 39.1 SAR per acquisition, the client's unit economics were fully validated and ready to scale.</p>
+    </div>
+
+    <div class="quote-bar">
+      <i class="ti ti-quote"></i>
+      <p><b>Every 1 SAR spent returned 28.64 SAR in revenue.</b> Sustained across 2.5M+ impressions, 894 verified purchase conversions, and a 4.27% CTR — all tracked and verified inside Google Ads.</p>
+    </div>
+
+    <div class="footer-cta">
+      <h3>Want results like these for your brand?</h3>
+      <p>Book a free 15-minute strategy call to audit your current campaigns and map out your growth path.</p>
+      <a href="#contact" class="cta-btn" onclick="showTab('contact', document.querySelectorAll('.nav-tab')[3]); return false;">
+        <i class="ti ti-calendar"></i> Book Your Free Strategy Call
+      </a>
+    </div>
+  </section>
+
+  <!-- CASE STUDY 2 -->
+  <section id="cs2" class="section" role="tabpanel">
+    <div class="cs-top">
+      <div class="tag-row">
+        <span class="tag t-green"><i class="ti ti-brand-google"></i> Google Ads</span>
+        <span class="tag t-blue">E-Commerce</span>
+        <span class="tag t-amber">Lead Generation</span>
+      </div>
+      <h2>Building a <em>Predictable Sales Engine</em><br>From Absolute Zero</h2>
+      <p class="cs-sub">No proven system. No tracking. No existing campaigns. We built everything from scratch — and delivered 2,015 purchases and $199K+ in revenue across 5 campaigns.</p>
+    </div>
+
+    <div class="metrics-grid">
+      <div class="mc accent">
+        <div class="mc-lbl">Total Revenue</div>
+        <div class="mc-val">$199,912</div>
+        <div class="mc-sub">USD generated</div>
+      </div>
+      <div class="mc accent">
+        <div class="mc-lbl">Total Purchases</div>
+        <div class="mc-val">2,015</div>
+        <div class="mc-sub">From zero</div>
+      </div>
+      <div class="mc">
+        <div class="mc-lbl">Total Spend</div>
+        <div class="mc-val">$31,256</div>
+        <div class="mc-sub">Ad investment</div>
+      </div>
+      <div class="mc">
+        <div class="mc-lbl">Avg. ROAS</div>
+        <div class="mc-val">6.40x</div>
+        <div class="mc-sub">Across 5 campaigns</div>
+      </div>
+      <div class="mc">
+        <div class="mc-lbl">Cost / Purchase</div>
+        <div class="mc-val">$15.51</div>
+        <div class="mc-sub">Avg. CPA</div>
+      </div>
+      <div class="mc">
+        <div class="mc-lbl">Adds to Cart</div>
+        <div class="mc-val">15,132</div>
+        <div class="mc-sub">Total</div>
+      </div>
+      <div class="mc">
+        <div class="mc-lbl">Cost/Add to Cart</div>
+        <div class="mc-val">$2.07</div>
+        <div class="mc-sub">Efficiency metric</div>
+      </div>
+      <div class="mc">
+        <div class="mc-lbl">Outbound Clicks</div>
+        <div class="mc-val">28,876</div>
+        <div class="mc-sub">Total traffic</div>
+      </div>
+    </div>
+
+    <div class="proof-wrap">
+      <div class="proof-hd">
+        <i class="ti ti-shield-check"></i>
+        <span>Live campaign proof — 5 campaigns, full funnel</span>
+        <span class="live-badge">Verified</span>
+      </div>
+      <img src="assets/cs2-proof.png" alt="Campaign manager showing 2,015 purchases, $199,912 revenue, 6.40 ROAS across 5 campaigns on $31,256 spend">
+      <div class="proof-cap">Campaign manager &nbsp;·&nbsp; 5 campaigns &nbsp;·&nbsp; $31,256 spend &nbsp;·&nbsp; 2,015 purchases &nbsp;·&nbsp; $199,912.85 revenue &nbsp;·&nbsp; 6.40x avg. ROAS</div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="block">
+      <div class="block-hd red"><i class="ti ti-alert-triangle"></i> The Challenge</div>
+      <p class="block-body">The client had <b>no proven acquisition system, no conversion tracking, and no existing campaign infrastructure</b>. High competition and limited brand awareness meant every mistake would be expensive. Starting from zero meant building the foundation and the growth engine simultaneously.</p>
+      <ul class="list">
+        <li><i class="ti ti-x red"></i>No proven ad strategy or historical data to build on</li>
+        <li><i class="ti ti-x red"></i>No conversion tracking — flying completely blind on ROI</li>
+        <li><i class="ti ti-x red"></i>High cost and low quality leads from existing organic efforts</li>
+        <li><i class="ti ti-x red"></i>Unstable sales and zero scalability path</li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <div class="block-hd blue"><i class="ti ti-settings-2"></i> The Approach</div>
+      <p class="block-body">Built a <b>full-funnel lead generation system</b> focused on attracting, engaging, and converting the right audience — from the ground up, with every decision backed by data.</p>
+      <ul class="list" style="margin-top: 1rem;">
+        <li><i class="ti ti-check green"></i>In-depth market and audience research before any spend</li>
+        <li><i class="ti ti-check green"></i>High-intent targeting and granular ad set segmentation</li>
+        <li><i class="ti ti-check green"></i>Compelling offers and data-driven ad creatives</li>
+        <li><i class="ti ti-check green"></i>Conversion-optimised landing experience built in parallel</li>
+        <li><i class="ti ti-check green"></i>Ongoing A/B testing, optimisation, and structured scaling</li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <div class="block-hd green"><i class="ti ti-trophy"></i> The Results</div>
+      <p class="block-body">5 campaigns. <b>2,015 purchases. $199,912.85 in revenue. 6.40x average ROAS.</b> The most efficient campaign hit 10.05x ROAS on $2,550 in spend — proof the system worked across budget levels. At $2.07 cost per add-to-cart and $15.51 per purchase, the economics held from first dollar to last.</p>
+    </div>
+
+    <div class="quote-bar">
+      <i class="ti ti-quote"></i>
+      <p><b>ROAS is important, but sustainable growth comes from building a system, not chasing numbers.</b> The focus was on quality leads, lower cost per action, and a scalable acquisition engine that compounds over time.</p>
+    </div>
+
+    <div class="footer-cta">
+      <h3>Ready to build your own predictable sales engine?</h3>
+      <p>Book a free 15-minute strategy call and let's map out your growth architecture from day one.</p>
+      <a href="#contact" class="cta-btn" onclick="showTab('contact', document.querySelectorAll('.nav-tab')[3]); return false;">
+        <i class="ti ti-calendar"></i> Book Your Free Strategy Call
+      </a>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section" role="tabpanel">
+    <div class="services-intro">
+      <h2>What I Can Do <em>For Your Brand</em></h2>
+      <p>Every service is built around one goal: generating measurable revenue, not vanity metrics. Here's exactly what I bring to the table.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="svc-card">
+        <div class="svc-icon"><i class="ti ti-brand-google"></i></div>
+        <h3>Google Ads Management</h3>
+        <p>Full-funnel search and shopping campaigns built for maximum ROAS — from keyword architecture to bid strategy.</p>
+        <ul class="svc-list">
+          <li><i class="ti ti-check"></i>Search intent segmentation</li>
+          <li><i class="ti ti-check"></i>Negative keyword architecture</li>
+          <li><i class="ti ti-check"></i>Smart bidding optimisation</li>
+          <li><i class="ti ti-check"></i>Shopping &amp; Performance Max</li>
+        </ul>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon"><i class="ti ti-brand-meta"></i></div>
+        <h3>Meta Ads Management</h3>
+        <p>Audience-first Meta campaigns that find, engage, and convert your ideal buyers at every funnel stage.</p>
+        <ul class="svc-list">
+          <li><i class="ti ti-check"></i>Audience research &amp; targeting</li>
+          <li><i class="ti ti-check"></i>Creative strategy &amp; testing</li>
+          <li><i class="ti ti-check"></i>Retargeting &amp; lookalike funnels</li>
+          <li><i class="ti ti-check"></i>Catalogue &amp; dynamic ads</li>
+        </ul>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon"><i class="ti ti-users"></i></div>
+        <h3>Lead Generation Systems</h3>
+        <p>End-to-end lead gen architecture — from ad to landing page to CRM — built for cost-efficient, scalable acquisition.</p>
+        <ul class="svc-list">
+          <li><i class="ti ti-check"></i>Full-funnel campaign design</li>
+          <li><i class="ti ti-check"></i>Landing page optimisation</li>
+          <li><i class="ti ti-check"></i>CPA optimisation</li>
+          <li><i class="ti ti-check"></i>Lead quality filtering</li>
+        </ul>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon"><i class="ti ti-chart-line"></i></div>
+        <h3>Analytics &amp; Tracking Setup</h3>
+        <p>Accurate data is the foundation of every profitable campaign. I set up tracking that gives you a single source of truth.</p>
+        <ul class="svc-list">
+          <li><i class="ti ti-check"></i>GA4 &amp; GTM implementation</li>
+          <li><i class="ti ti-check"></i>Conversion tracking audit</li>
+          <li><i class="ti ti-check"></i>Meta Pixel &amp; CAPI setup</li>
+          <li><i class="ti ti-check"></i>Custom dashboard reporting</li>
+        </ul>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon"><i class="ti ti-ab-2"></i></div>
+        <h3>A/B Testing &amp; Optimisation</h3>
+        <p>Systematic testing that compounds — removing guesswork and replacing it with data-backed decisions at every stage.</p>
+        <ul class="svc-list">
+          <li><i class="ti ti-check"></i>Ad copy &amp; creative testing</li>
+          <li><i class="ti ti-check"></i>Landing page split testing</li>
+          <li><i class="ti ti-check"></i>Audience &amp; bid strategy tests</li>
+          <li><i class="ti ti-check"></i>Structured test calendars</li>
+        </ul>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon"><i class="ti ti-target"></i></div>
+        <h3>Performance Audit</h3>
+        <p>A deep-dive review of your existing Google or Meta account — identifying exactly what's wasting budget and what to fix first.</p>
+        <ul class="svc-list">
+          <li><i class="ti ti-check"></i>Full account structure review</li>
+          <li><i class="ti ti-check"></i>Budget waste identification</li>
+          <li><i class="ti ti-check"></i>Actionable priority roadmap</li>
+          <li><i class="ti ti-check"></i>Competitor gap analysis</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="block" style="background: var(--surf2); border-color: var(--border);">
+      <div class="block-hd blue"><i class="ti ti-building-store"></i> Who This Is For</div>
+      <p class="block-body" style="margin-bottom: 1rem;">I work best with brands that are serious about scaling. If you're in one of these categories, we're likely a strong fit.</p>
+      <div class="who-grid">
+        <div class="who-card"><i class="ti ti-shopping-cart"></i><span>E-Commerce stores</span></div>
+        <div class="who-card"><i class="ti ti-briefcase"></i><span>Service businesses</span></div>
+        <div class="who-card"><i class="ti ti-map-pin"></i><span>Local GCC brands</span></div>
+        <div class="who-card"><i class="ti ti-device-laptop"></i><span>SaaS &amp; tech companies</span></div>
+        <div class="who-card"><i class="ti ti-trending-up"></i><span>Brands ready to scale</span></div>
+        <div class="who-card"><i class="ti ti-rocket"></i><span>New market entrants</span></div>
+      </div>
+    </div>
+
+    <div class="footer-cta">
+      <h3>Not sure which service you need?</h3>
+      <p>Book a free 15-minute strategy call and I'll tell you exactly where your biggest growth opportunity is — no pitch, no pressure.</p>
+      <a href="#contact" class="cta-btn" onclick="showTab('contact', document.querySelectorAll('.nav-tab')[3]); return false;">
+        <i class="ti ti-calendar"></i> Book a Free Strategy Call
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section" role="tabpanel">
+    <div class="contact-hero">
+      <h2>Let's <span>Scale Your Brand</span><br>Together</h2>
+      <p>You've seen the proof. Now let's build your own predictable growth engine — using the same data-driven approach that generated 1M+ SAR and 2,015+ purchases for clients just like yours.</p>
+      <a href="https://wa.me/YOUR_NUMBER" class="cta-btn" style="display:inline-flex; margin: 0 auto;">
+        <i class="ti ti-brand-whatsapp"></i> Message on WhatsApp
+      </a>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-card-icon"><i class="ti ti-phone"></i></div>
+        <div>
+          <h4>Strategy Call (Free)</h4>
+          <p>15 minutes to audit your campaigns and identify your biggest growth lever.</p>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-card-icon"><i class="ti ti-mail"></i></div>
+        <div>
+          <h4>Email</h4>
+          <p>mostafa.ahmed6331@gmail.com</p>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-card-icon"><i class="ti ti-brand-linkedin"></i></div>
+        <div>
+          <h4>LinkedIn</h4>
+          <p>Connect to see more results, case studies, and weekly insights.</p>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-card-icon"><i class="ti ti-clock"></i></div>
+        <div>
+          <h4>Response Time</h4>
+          <p>Typically within 24 hours. Urgent projects welcome.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pitch-block">
+      <h3>What Happens When You Reach Out</h3>
+      <div class="pitch-steps">
+        <div class="pitch-step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <h4>15-min discovery call</h4>
+            <p>You share where you are now — current spend, platform, goals, and what's not working.</p>
+          </div>
+        </div>
+        <div class="pitch-step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <h4>Audit &amp; opportunity map</h4>
+            <p>I review your account and identify the 2–3 highest-impact changes that will move the needle fastest.</p>
+          </div>
+        </div>
+        <div class="pitch-step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <h4>Custom growth plan</h4>
+            <p>You receive a clear, actionable strategy — with realistic targets based on your budget and market.</p>
+          </div>
+        </div>
+        <div class="pitch-step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <h4>We build &amp; scale</h4>
+            <p>Once aligned, we execute — building the architecture, launching campaigns, and optimising to your targets.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="quote-bar">
+      <i class="ti ti-quote"></i>
+      <p><b>You don't need the highest budget to win.</b> You need the right strategy, the right audience, and continuous optimisation. That's exactly what I bring to every client engagement.</p>
+    </div>
+  </section>
+
+</div><!-- end page-wrapper -->
+
+<footer class="site-footer">
+  <p><b>Mustafa Ahmed</b> &nbsp;·&nbsp; Senior Performance Marketer &nbsp;·&nbsp; GCC &amp; North Africa &nbsp;·&nbsp; Google Ads · Meta Ads</p>
+</footer>
+
+<script>
+  function showTab(id, btn) {
+    document.querySelectorAll('.section').forEach(s => {
+      s.classList.remove('active');
+      s.setAttribute('aria-hidden', 'true');
+    });
+    document.querySelectorAll('.nav-tab').forEach(b => {
+      b.classList.remove('active');
+      b.setAttribute('aria-selected', 'false');
+    });
+    const target = document.getElementById(id);
+    if (target) {
+      target.classList.add('active');
+      target.removeAttribute('aria-hidden');
+    }
+    if (btn) {
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
